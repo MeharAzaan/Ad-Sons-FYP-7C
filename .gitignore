@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+dist/
+out/
+
+# Environment files (secrets — never commit)
+.env
+.env.local
+.env.*.local
+
+# Database backups
+backups/
+*.dump
+*.sql.gz
+
+# WhatsApp session (login keys — never share)
+whatsapp-session/
+
+# Deployment
+.vercel/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
